@@ -43,3 +43,13 @@ export const allProductsQuery = `
     }
   }
 `
+
+export const productTypesQuery = `
+  query getProductTypes($first: Int!) {
+    productTypes(first: $first) {
+      edges {
+        node
+      }
+    }
+  }
+`
