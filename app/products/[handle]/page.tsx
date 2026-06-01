@@ -1,5 +1,8 @@
+import Image from "next/image"
+
 import { client } from "@/lib/shopify"
 import { productQuery } from "@/lib/queries/products"
+import ProductCard from "../product-card";
 
 export default async function ProductPage({ params } : { params: Promise<{ handle: string }> }) {
   const { handle } = await params
@@ -8,9 +11,11 @@ export default async function ProductPage({ params } : { params: Promise<{ handl
     variables:  { handle },
   });
 
+  const product = data.product
+
   console.log(data)
 
   return (
-    <h1>{data.product.title}</h1>
+    <ProductCard product={product} />
   )
 }

@@ -4,7 +4,42 @@ export const productQuery = `
       id
       title
       handle
+      featuredImage {
+        url 
+        altText
+      }
+      priceRange {
+        minVariantPrice {
+          amount
+          currencyCode
+        }
+      }
     }
   }
 `;
 
+export const allProductsQuery = `
+  query getProducts($first: Int) {
+    products(first: $first) {
+      edges {
+        cursor
+        node {
+          id
+          title
+          handle
+          productType
+          featuredImage {
+            url 
+            altText
+          }
+          priceRange {
+            minVariantPrice {
+              amount
+              currencyCode
+            }
+          }
+        }
+      }
+    }
+  }
+`
