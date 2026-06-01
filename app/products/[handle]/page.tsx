@@ -1,6 +1,6 @@
 import Image from "next/image"
 
-import { client } from "@/lib/shopify"
+import { client } from "@/lib/client/shopify"
 import { productQuery } from "@/lib/queries/products"
 import ProductCard from "../product-card";
 

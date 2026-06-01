@@ -14,6 +14,13 @@ export const productQuery = `
           currencyCode
         }
       }
+      variants(first: 1) {
+        edges {
+          node {
+            id
+          }
+        }
+      }
     }
   }
 `;
@@ -36,6 +43,13 @@ export const allProductsQuery = `
             minVariantPrice {
               amount
               currencyCode
+            }
+          }
+          variants(first: 1) {
+            edges {
+              node {
+                id
+              }
             }
           }
         }

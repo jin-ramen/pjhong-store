@@ -1,6 +1,6 @@
-import { client } from "@/lib/shopify"
+import { client } from "@/lib/client/shopify"
 import { allProductsQuery, productTypesQuery } from "@/lib/queries/products"
-import { ProductNode } from "@/types/shopify"
+import { ProductNode } from "@/types/shopify-type"
 
 import ProductCard  from "./product-card"
 import CategoryDropdown from "./category-dropdown"

@@ -12,6 +12,13 @@ export type Product = {
       currencyCode: string
     }
   }
+  variants: {
+    edges: {
+      node: {
+        id: string
+      }
+    }[]
+  }
   productType: string
 }
 
